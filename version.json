@@ -1,6 +1,6 @@
 ﻿{
   "Name": "TechGuide",
-  "Version": "2026.0923.0001.00",
-  "Changelog": "负面停手补绝妖星P4动静剑（加速度炸弹5546）及4144",
+  "Version": "2026.1027.0001.00",
+  "Changelog": "贤者心关/DOT与占星单体改用Aura ID判定，避免RB更新后无限补心关与DOT",
   "DownloadUrl": "https://cdn.jsdelivr.net/gh/sortec001/tech-guide-rb-repo@main/release/TechGuide/latest.zip"
 }
