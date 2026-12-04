@@ -1,6 +1,6 @@
 ﻿{
   "Name": "TechGuide",
-  "Version": "2026.1027.0001.00",
-  "Changelog": "贤者心关/DOT与占星单体改用Aura ID判定，避免RB更新后无限补心关与DOT",
+  "Version": "2026.1204.0001.00",
+  "Changelog": "修复例程双实例与Rotation缓存；脱战Boss序列每拍重建卡顿；高频施法日志门控；AOE人数判定减分配；本地refs自动同步ReferenceAssemblies",
   "DownloadUrl": "https://cdn.jsdelivr.net/gh/sortec001/tech-guide-rb-repo@main/release/TechGuide/latest.zip"
 }
